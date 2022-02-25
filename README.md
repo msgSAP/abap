@@ -1,29 +1,27 @@
-# README #
+# Exercises ABAP
 
-This README would normally document whatever steps are necessary to get your application up and running.
 
-### What is this repository for? ###
+## Inhaltsverzeichnis
 
-* Quick summary
-* Version
-* [Learn Markdown](https://bitbucket.org/tutorials/markdowndemo)
+### Kapitel 1: Einführung in ABAP in Eclipse
 
-### How do I get set up? ###
+#### [Paket anlegen](part1/README.md)
+#### [Entwickeln von ABAP-Anwendungen](part2/README.md)
 
-* Summary of set up
-* Configuration
-* Dependencies
-* Database configuration
-* How to run tests
-* Deployment instructions
+### Kapitel 2: Einführung in das ABAP Dictionary
 
-### Contribution guidelines ###
+#### [Verwendung von globalen Strukturen für Datenobjekte](part3/README.md)
 
-* Writing tests
-* Code review
-* Other guidelines
+### Kapitel 3: Grundlegende ABAP Sprachelemente
 
-### Who do I talk to? ###
+#### [Grundlegende ABAP-Anweisungen](part4/README.md)
+#### [Arbeiten mit Strukturen](part5/README.md)
+#### [Arbeiten mit internen Tabellen](part6/README.md)
+#### [Meldungen, Nachrichtenklassen und Nachrichten](part7/README.md)
 
-* Repo owner or admin
-* Other community or team contact
+### Kapitel 4: Datenbeschaffung
+
+#### [Lesen mehrerer Zeilen per Schleife](part8/README.md)
+#### [Füllen und Sortieren einer internen Tabelle](part9/README.md)
+#### [SQL Konsole und Join](part10/README.md)
+#### [Ändernde Zugriffe](part11/README.md)
