@@ -5,6 +5,8 @@ Am Ende dieser Übungen können Sie:
 - technische Namen von Datentypen und –Objekten ermitteln, die in einer Anwendung verwendet werden
 - Verwendungsnachweise innerhalb einer ABAP-Anwendung durchführen
 
+[Lösung](solution/solution.md)
+
 Eine gegebene ABAP-Anwendung soll dahingehend untersucht werden, ob und wenn ja welche globalen Datentypen verwendet werden.
 Anwendung: `ZABAP010_##_GET_START_1`
 

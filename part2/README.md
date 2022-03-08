@@ -6,6 +6,8 @@ Am Ende dieser Übungen können Sie:
 - ABAP-Anwendungen auf ihre syntaktische Korrektheit überprüfen
 - ABAP-Anwendungen testen und aktivieren
 
+[Lösung](solution/solution.md)
+
 Erstellen Sie eine ABAP-Anwendung, die Ihnen Zusatzinformationen zu allen vorhandenen Reisen auf der Konsole ausgibt.
 Beschaffen Sie sich die Daten aus der Datenbanktabelle `/DMO/TRAVEL`.
 Anwendung: `ZABAP010_##_TR_LIST` (## steht für die zweistellige Gruppennummer)

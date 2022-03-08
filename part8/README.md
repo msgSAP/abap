@@ -5,6 +5,8 @@ Am Ende dieser Übungen können Sie:
 - schleifenartige Datenbankzugriffe programmieren
 - die Menge der selektierten Daten gemäß einem Eingabeparameter eingrenzen
 
+[Lösung](solution/solution.md)
+
 Erweitern Sie Ihre ABAP-Anwendung zur Ausgabe der Reisen derart, dass nur noch die Reisen für einen bestimmten Kunden ausgegeben werden.
 
 Kopiervorlage: `ZABAP010_##_TR_LIST`

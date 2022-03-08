@@ -4,6 +4,8 @@ Am Ende dieser Übungen können Sie:
 
 - eine Abfrage auf der SQL Konsole ausführen
 
+[Lösung](solution/solution.md)
+
 1. Starten Sie die SQL Konsole mit Rechts-Klick auf das System in Eclipse.
 
 2. Formulieren Sie eine SQL Abfrage die die folgenden Felder der Tabelle für Reisen (`/DMO/TRAVEL`) ausgeben soll:

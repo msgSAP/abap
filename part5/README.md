@@ -5,6 +5,8 @@ Am Ende dieser Übungen können Sie:
 - den Debugger einsetzen, um den Datenfluss zu
 - die ABAP-Anweisung `MOVE-CORRESPONDING` einsetzen, um Wertzuweisungen zwischen Strukturen vorzunehmen
 
+[Lösung](solution/solution.md)
+
 Eine gegebene ABAP-Anwendung soll dahingehend untersucht werden, wann und wie welche Daten zwischen welchen strukturierten Datenobjekten transportiert werden.
 Anwendung: `ZABAP010_##_GET_START_2`
 

@@ -5,6 +5,8 @@ Am Ende dieser Übungen können Sie:
 - Eine Nachrichtenklasse anlegen
 - Nachrichten anlegen und in der Anwendung nutzen
 
+[Lösung](solution/solution.md)
+
 Erweitern Sie Ihre Anwendung zu internen Tabellen. Es soll eine Zeile per Einzelsatz-Zugriff gelesen werden. Falls ein Satz gefunden wurde, soll eine Informations-Nachricht erscheinen.
 
 Anwendung:	`ZABAP010_##_ITAB_LOOP`

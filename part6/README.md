@@ -7,6 +7,8 @@ Am Ende dieser Übungen können Sie:
 - interne Tabellen per Array Fetch füllen
 - den Inhalt von internen Tabellen per Schleife weiterverarbeiten
 
+[Lösung](solution/solution.md)
+
 Erstellen Sie eine ABAP-Anwendung, die Ihnen alle vorhandenen Flüge in der Konsole ausgibt.
 Beschaffen Sie sich die Daten aus der Datenbanktabelle `/DMO/FLIGHT`. Benutzen Sie anschließend die `LOOP ... ENDLOOP` Anweisung, um die einzelnen Datensätze in der Konsole auszugeben.
 

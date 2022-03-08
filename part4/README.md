@@ -7,6 +7,8 @@ Am Ende dieser Übungen können Sie:
 - bedingte Verzweigungen implementieren
 - Berechnungen durchführen
 
+[Lösung](solution/solution.md)
+
 Es soll eine einfache ABAP-Anwendung für die vier Grundrechenarten erstellt werden.
 Die Werte und der Rechenoperator werden in der Anwendung vorgegeben. Das Ergebnis soll auf der Konsole ausgegeben werden.
 Anwendung:	`ZABAP010_##_COMPUTE` (## steht für die zweistellige Gruppennummer)

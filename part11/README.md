@@ -4,6 +4,8 @@ Am Ende dieser Übungen können Sie:
 
 - Datenbanktabellen leeren und Einträge einfügen
 
+[Lösung](solution/solution.md)
+
 Sie haben bereits eigene Datenbanktabellen angelegt. Diese enthalten noch keine Daten.
 Fügen Sie Daten in die Datenbanktabellen ein.
 

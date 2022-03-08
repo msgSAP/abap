@@ -5,6 +5,8 @@ Am Ende dieser Übungen können Sie:
 - eine interne Tabelle durch Anhängen von Datensätzen füllen
 - den Inhalt einer internen Tabelle sortieren
 
+[Lösung](solution/solution.md)
+
 Erweitern Sie Ihre ABAP-Anwendung zur Ausgabe der Reisen derart, dass die Reisen nach Tagen sortiert auf der Konsole erscheinen.
 Hängen Sie dazu die gelesenen Datensätze zum Kunden an eine interne Tabelle an
 
