@@ -2,12 +2,12 @@
 
 Am Ende dieser Übungen können Sie:
 
-- den Debugger einsetzen, um den Datenfluss zu
+- den Debugger einsetzen, um den Datenfluss zu verfolgen
 - die ABAP-Anweisung `MOVE-CORRESPONDING` einsetzen, um Wertzuweisungen zwischen Strukturen vorzunehmen
 
 [Lösung](solution/solution.md)
 
-Eine gegebene ABAP-Anwendung soll dahingehend untersucht werden, wann und wie welche Daten zwischen welchen strukturierten Datenobjekten transportiert werden.
+Eine gegebene ABAP-Anwendung soll dahingehend untersucht werden, wann und wie welche Daten zwischen welchen strukturierten Datenobjekten transportiert werden.  
 Anwendung: `ZABAP010_##_GET_START_2`
 
 1. Legen Sie die Klasse `ZABAP010_##_GET_START_2` für eine Konsolenanwendung an (##: Benutzernummer oder beachten Sie die Namenskonventionen, die Ihnen der Dozent vorgibt).
@@ -42,16 +42,13 @@ Anwendung: `ZABAP010_##_GET_START_2`
 
 5. Führen Sie die Anwendung aus.
 
-6. Überzeugen Sie sich davon, ob alle Datenobjekte initialisiert sind.
-
-   Übernehmen Sie alle in der Anwendung definierten Datenobjekte in die Feldansicht auf.
-
+6. Überzeugen Sie sich davon, ob alle Datenobjekte initialisiert sind.  
+   Übernehmen Sie alle in der Anwendung definierten Datenobjekte in die Feldansicht auf.  
    Informieren Sie sich über die Struktur und die Typisierung der einzelnen Komponenten.
 
-7. Verfolgen Sie den Anwendungsfluss, indem Sie mit Einzelschritt (F5) immer zur nächsten ABAP-Anweisung springen.
-
-   Welche Felder der Struktur `ls_travel` werden durch die `SELECT`-Anweisung gefüllt?
-
+7. Verfolgen Sie den Anwendungsfluss, indem Sie mit Einzelschritt (F5) immer zur nächsten ABAP-Anweisung springen.  
+   Welche Felder der Struktur `ls_travel` werden durch die `SELECT`-Anweisung gefüllt?  
    Welchen Wert hat das Systemfeld `sy-subrc` nach dieser Anweisung?
 
-8. Verfolgen Sie den Kopiervorgang von der Struktur `ls_travel` in die Struktur `ls_travel_info`. Welche Feldwerte werden kopiert?
+8. Verfolgen Sie den Kopiervorgang von der Struktur `ls_travel` in die Struktur `ls_travel_info`.  
+   Welche Feldwerte werden kopiert?
