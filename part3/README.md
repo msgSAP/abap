@@ -31,16 +31,16 @@ Anwendung: `ZABAP010_##_GET_START_1`
 
 5. Untersuchen Sie die Anwendung:
     
-    - Welche Datenobjekte gibt es?      
+    1. Welche Datenobjekte gibt es?      
       Wo sind sie definiert?      
-      Wo werden Sie verwendet? Nutzen Sie den Verwendungsnachweis (Rechte Maustaste  Get Where-used List…).
+      Wo werden Sie verwendet? Nutzen Sie den Verwendungsnachweis (Rechte Maustaste -> Get Where-used List…).
     
-    - Wie erfolgt die Ausgabe in der Konsole?
+    2. Wie erfolgt die Ausgabe in der Konsole?
 
-    - Über welche Anweisung findet die Kommunikation mit der Datenbank statt?  
+    3. Über welche Anweisung findet die Kommunikation mit der Datenbank statt?  
       Navigieren Sie in die Schlüsselwort-Dokumentation zu dieser Anweisung (F1).  
       Von welcher Datenbanktabelle werden Daten gelesen?  
       Navigieren Sie in die Definition der Datenbanktabelle. Welche Spalten besitzt die Datenbanktabelle?
 
-    - Es wird nur eine Zeile von der Datenbanktabelle gelesen. In welchem Datenobjekt steht die Information, welche Zeile gelesen werden soll?  
+    4. Es wird nur eine Zeile von der Datenbanktabelle gelesen. In welchem Datenobjekt steht die Information, welche Zeile gelesen werden soll?  
       Wann wird die Variable gefüllt, welche die Information über die zu lesende Zeile der Datenbanktabelle enthält?
