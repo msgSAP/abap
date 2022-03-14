@@ -8,16 +8,18 @@ Am Ende dieser Übungen können Sie:
 
 [Lösung](solution/solution.md)
 
-Erstellen Sie eine ABAP-Anwendung, die Ihnen Zusatzinformationen zu allen vorhandenen Reisen auf der Konsole ausgibt.
-Beschaffen Sie sich die Daten aus der Datenbanktabelle `/DMO/TRAVEL`.
+Erstellen Sie eine ABAP-Anwendung, die Ihnen Zusatzinformationen zu allen vorhandenen Reisen auf der Konsole ausgibt.  
+Beschaffen Sie sich die Daten aus der Datenbanktabelle `/DMO/TRAVEL`.  
 Anwendung: `ZABAP010_##_TR_LIST` (## steht für die zweistellige Gruppennummer)
 
-1. Legen Sie die Klasse `ZABAP010_##_TR_LIST` für eine Konsolenanwendung an (##: Benutzernummer oder beachten Sie die Namenskonventionen, die Ihnen der Dozent vorgibt).
-
+1. Legen Sie die Klasse `ZABAP010_##_TR_LIST` für eine Konsolenanwendung an (##: Benutzernummer oder beachten Sie die Namenskonventionen, die Ihnen der Dozent vorgibt).  
+Tragen Sie im Popup for die ABAP Klasse bei Interfaces if_oo_adt_classrun ein.  
+Fügen Sie im folgenden die Anweisungen zwischen "METHOD if_oo_adt_classrun~main. ... ENDMETHOD." ein
+        
 2. Definieren Sie einen Arbeitsbereich für die Datenbeschaffung (Namensvorschlag: ls_travel) und ein Datenobjekt für die Ausgabe (Namensvorschlag: lv_concat).
 
         DATA ls_travel TYPE /dmo/travel.
-        DATA lv_concat TYPE string.```
+        DATA lv_concat TYPE string.
 
 3. Programmieren Sie einen Schleifenzugriff auf alle Datensätze der Datenbanktabelle `/DMO/TRAVEL`.
 
