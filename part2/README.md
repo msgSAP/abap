@@ -13,8 +13,9 @@ Beschaffen Sie sich die Daten aus der Datenbanktabelle `/DMO/TRAVEL`.
 Anwendung: `ZABAP010_##_TR_LIST` (## steht für die zweistellige Gruppennummer)
 
 1. Legen Sie die Klasse `ZABAP010_##_TR_LIST` für eine Konsolenanwendung an (##: Benutzernummer oder beachten Sie die Namenskonventionen, die Ihnen der Dozent vorgibt).  
-Tragen Sie im Popup for die ABAP Klasse bei Interfaces if_oo_adt_classrun ein.  
-Fügen Sie im folgenden die Anweisungen zwischen "METHOD if_oo_adt_classrun~main. ... ENDMETHOD." ein
+Tragen Sie im Popup for die ABAP Klasse bei Interfaces if_oo_adt_classrun ein.
+
+Fügen Sie im folgenden die Anweisungen zwischen "METHOD if_oo_adt_classrun~main. ... ENDMETHOD." ein.
         
 2. Definieren Sie einen Arbeitsbereich für die Datenbeschaffung (Namensvorschlag: ls_travel) und ein Datenobjekt für die Ausgabe (Namensvorschlag: lv_concat).
 
