@@ -6,21 +6,21 @@ Am Ende dieser Übungen können Sie:
 
 [Lösung](solution/solution.md)
 
-Sie haben bereits eigene Datenbanktabellen angelegt. Diese enthalten noch keine Daten.
+Sie haben bereits eigene Datenbanktabellen angelegt. Diese enthalten noch keine Daten.  
 Fügen Sie Daten in die Datenbanktabellen ein.
 
 Anwendung:	`ZABAP010_##_DATA_GENERATOR`
 
 1. Legen Sie die ausführbare Anwendung `ZABAP010_##_DATA_GENERATOR` an.
 
-2. Die Anwendung soll immer wieder aufgerufen werden können.
-   Also müssen Sie zu Beginn dafür sorgen, dass die bereits vorhandenen Einträge in den Datenbanktabellen `ZRAPH_##_Travel`, `ZRAPH_##_Booking`, `ZRAPH_##_BookSup` und `ZRAPH_##_RoomRsv` gelöscht werden.
+2. Die Anwendung soll immer wieder aufgerufen werden können.  
+   Also müssen Sie zu Beginn dafür sorgen, dass die bereits vorhandenen Einträge in den Datenbanktabellen `ZRAPH_##_Travel`, `ZRAPH_##_Booking`, `ZRAPH_##_BookSup` und `ZRAPH_##_RoomRsv` gelöscht werden.  
    Verwenden Sie dazu die `DELETE` Anweisung auf die Datenbanktabellen.
 
-3. Füllen Sie Ihre persönlichen Travel-, Booking- und BookingSupplement-Tabellen mit den Daten aus den entsprechenden `/DMO/`-Referenz-Tabellen (`/DMO/A_TRAVEL_D`, `/DMO/A_BOOKING_D` und `/DMO/A_BKSUPPL_D`).
+3. Füllen Sie Ihre persönlichen Travel-, Booking- und BookingSupplement-Tabellen mit den Daten aus den entsprechenden `/DMO/`-Referenz-Tabellen (`/DMO/A_TRAVEL_D`, `/DMO/A_BOOKING_D` und `/DMO/A_BKSUPPL_D`).  
    Hierzu müssen sie zuerst die Einträge aus einer der `/DMO/`-Referenz-Tabellen selektieren und dann mit der `INSERT` Anweisung in Ihre zugehörige persönlichen Datenbanktabellen einfügen.
 
-4. Für die Raumreservierungen müssen Einträge basierend auf den jeweils verfügbaren Hotels und Reisen dynamisch generiert werden.
+4. Für die Raumreservierungen müssen Einträge basierend auf den jeweils verfügbaren Hotels und Reisen dynamisch generiert werden.  
    Verwenden Sie dazu den folgenden Quellcode:
 
         " Clear personal room reservation table and fill it from data generated
