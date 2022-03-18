@@ -13,7 +13,7 @@ Kopiervorlage: `ZABAP010_##_TR_LIST`
 
 Anwendung: `ZABAP010_##_SELECT_CUSTOMER`
 
-1. Kopieren Sie Ihre ausführbare Anwendung `ZABAP010_##_TR_LIST` (Lösung der Übung 1 zu Kapitel – Einführung in ABAP in Eclipse) auf den neuen Namen `ZABAP010_##_SELECT_CUSTOMER`.
+1. Kopieren Sie Ihre ausführbare Anwendung `ZABAP010_##_TR_LIST` (Lösung der Übung 2. zu Kapitel – Einführung in ABAP in Eclipse) auf den neuen Namen `ZABAP010_##_SELECT_CUSTOMER`.
 
 2. Ändern Sie die Typisierung des Arbeitsbereichs (Namensvorschlag: `ls_travel`):  
    Verwenden Sie nun die globale Struktur `ZRAPH_##_TRAVEL_INFO`.  
