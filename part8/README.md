@@ -17,7 +17,9 @@ Anwendung: `ZABAP010_##_SELECT_CUSTOMER`
 
 2. Ändern Sie die Typisierung des Arbeitsbereichs (Namensvorschlag: `ls_travel`):  
    Verwenden Sie nun die globale Struktur `ZRAPH_##_TRAVEL_INFO`.  
-   Informieren Sie sich über die Teilfelder dieser Struktur.
+   Informieren Sie sich über die Teilfelder dieser Struktur.  
+   Diese Struktur enthält keine Komponenten `status`.  
+   Entfernen Sie die Verwendung der Komponentne Status aus Ihrer Anwendung.
 
 3. Definieren Sie eine Konstante für eine Kundennummer (Namensvorschlag: `lc_customer_id`).
    Setzen Sie die Konstante auf eine beliebige existierende Kundennummer.
