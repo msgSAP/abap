@@ -20,7 +20,7 @@ Anwendung: `ZABAP010_##_ITAB_LOOP`
 2. In einer internen Tabelle sollen Daten der Datenbanktabelle `/DMO/FLIGHT` gepuffert werden.  
 Es empfiehlt sich daher eine interne Tabelle so zu definieren, dass ihr Zeilentyp kompatibel zur Zeilenstruktur von `/DMO/FLIGHT` ist.  
 Suchen Sie alle internen Tabellentypen heraus, die diese Bedingung erfüllen.  
-Hinweis: Nutzen Sie den Verwendungsnachweis und im Anschluss die Filter Funktion.
+Hinweis: Nutzen Sie den Verwendungsnachweis und die Filter Funktion.
 
 3. Definieren Sie eine interne Tabelle (Namensvorschlag: `lt_flight`) auf der Grundlage eines der gefundenen globalen Tabellentypen.
 
