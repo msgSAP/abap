@@ -12,10 +12,10 @@ eval "$(ssh-agent)"
 ssh-keyscan -t rsa bitbucket.org >> ~/.ssh/known_hosts
 
 echo "Enabling source ssh key"
-chmod 600 ../.ssh/key.pub
+chmod 600 .ssh/key.pub
 # Only for local debugging
 # git config --local core.sshCommand "/usr/bin/ssh -i .ssh"
-ssh-add ../.ssh/key.pub
+ssh-add .ssh/key.pub
 
 if [ "$?" != "0" ]; then
     echo "Failed to load source ssh key"
@@ -45,10 +45,10 @@ if [ "$?" != "0" ]; then
 fi
 
 echo "Enabling the target ssh key"
-chmod 600 ../.ssh/key.pub
+chmod 600 .ssh/key.pub
 # Only for local debugging
 # git config --local core.sshCommand "/usr/bin/ssh -i ../.ssh"
-ssh-add ../.ssh/key.pub
+ssh-add .ssh/key.pub
 
 if [ "$?" != "0" ]; then
     echo "Failed to load target ssh key"
