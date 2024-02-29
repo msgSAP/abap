@@ -11,7 +11,7 @@ pwd
 eval "$(ssh-agent)"
 
 echo "Enabling source ssh key"
-chmod 600 .ssh
+chmod 600 .ssh/key.pub
 # Only for local debugging
 # git config --local core.sshCommand "/usr/bin/ssh -i .ssh"
 ssh-add .ssh/key.pub
