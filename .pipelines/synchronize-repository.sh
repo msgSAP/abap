@@ -1,7 +1,7 @@
 #!/bin/sh
 
 SOURCE_REPOSITORY_NAME=abap
-SOURCE_URL=msg-hsc/abap
+SOURCE_URL=git@bitbucket.org:msg-hsc/abap.git
 TARGET_REPOSITORY_NAME=abap
 TARGET_URL=git@bitbucket.org:erp-praktikum/abap.git
 
