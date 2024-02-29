@@ -9,18 +9,18 @@ echo "Current path is"
 pwd
 
 eval "$(ssh-agent)"
-#ssh-keyscan -t rsa bitbucket.org >> ~/.ssh/known_hosts
+ssh-keyscan -t rsa bitbucket.org >> ~/.ssh/known_hosts
 
-#echo "Enabling source ssh key"
-#chmod 600 .ssh/key.pub
+echo "Enabling source ssh key"
+chmod 600 .ssh/key.pub
 # Only for local debugging
 # git config --local core.sshCommand "/usr/bin/ssh -i .ssh"
-#ssh-add .ssh/key.pub
+ssh-add .ssh/key.pub
 
-#if [ "$?" != "0" ]; then
-    #echo "Failed to load source ssh key"
-    #exit 1
-#fi
+if [ "$?" != "0" ]; then
+    echo "Failed to load source ssh key"
+    exit 1
+fi
 
 echo "Deleting any old source that may exist"
 rm -rf $SOURCE_REPOSITORY_NAME
@@ -44,16 +44,16 @@ if [ "$?" != "0" ]; then
     exit 1
 fi
 
-#echo "Enabling the target ssh key"
-#chmod 600 .ssh/key.pub
+echo "Enabling the target ssh key"
+chmod 600 .ssh/key.pub
 # Only for local debugging
 # git config --local core.sshCommand "/usr/bin/ssh -i ../.ssh"
-#ssh-add .ssh/key.pub
+ssh-add .ssh/key.pub
 
-#if [ "$?" != "0" ]; then
-    #echo "Failed to load target ssh key"
-    #exit 1
-#fi
+if [ "$?" != "0" ]; then
+    echo "Failed to load target ssh key"
+    exit 1
+fi
 
 echo "Adding the target as mirror remote"
 git remote add --mirror=fetch target $TARGET_URL
