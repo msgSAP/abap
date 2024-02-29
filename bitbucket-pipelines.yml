@@ -1,0 +1,9 @@
+pipelines:
+  default:
+      - step:
+          runs-on:
+            - self.hosted
+            - linux
+          script:
+            - sh .pipelines/synchronize-repo.sh
+            - echo "Repository has been successfully synchronized."
