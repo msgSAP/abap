@@ -1,9 +1,6 @@
 pipelines:
   default:
       - step:
-          runs-on:
-            - 'self.hosted'
-            - 'linux'
           script:
             - sh .pipelines/synchronize-repository.sh
             - echo "Repository has been successfully synchronized."
