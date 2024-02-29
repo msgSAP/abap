@@ -14,7 +14,7 @@ echo "Enabling source ssh key"
 chmod 600 .ssh
 # Only for local debugging
 # git config --local core.sshCommand "/usr/bin/ssh -i .ssh"
-ssh-add .ssh/key
+ssh-add .ssh/key.pub
 
 if [ "$?" != "0" ]; then
     echo "Failed to load source ssh key"
@@ -47,7 +47,7 @@ echo "Enabling the target ssh key"
 chmod 600 ../.ssh
 # Only for local debugging
 # git config --local core.sshCommand "/usr/bin/ssh -i ../.ssh"
-ssh-add ../.ssh/key
+ssh-add ../.ssh/key.pub
 
 if [ "$?" != "0" ]; then
     echo "Failed to load target ssh key"
