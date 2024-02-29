@@ -1,8 +1,8 @@
 #!/bin/sh
 
-SOURCE_REPOSITORY_NAME=abap
+SOURCE_REPOSITORY_NAME=msg-hsc/abap
 SOURCE_URL=git@bitbucket.org:msg-hsc/abap.git
-TARGET_REPOSITORY_NAME=abap
+TARGET_REPOSITORY_NAME=erp-praktikum/abap
 TARGET_URL=git@bitbucket.org:erp-praktikum/abap.git
 
 echo "Current path is"
