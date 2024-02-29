@@ -5,5 +5,5 @@ pipelines:
             - self.hosted
             - linux
           script:
-            - sh .pipelines/synchronize-repo.sh
+            - sh .pipelines/synchronize-repository.sh
             - echo "Repository has been successfully synchronized."
