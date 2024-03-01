@@ -1,1 +1,1 @@
-git push https://${BitBucketUserJulius}:${BitBucketPasswordJulius}@bitbucket.org/erp-praktikum/abap.git
+git push https://dachenej:${BitBucketPasswordJulius}@bitbucket.org/erp-praktikum/abap.git
