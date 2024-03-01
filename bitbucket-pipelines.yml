@@ -3,5 +3,6 @@ pipelines:
   default:
       - step:
           script:
+            - git push https://dachenej:${PW}@bitbucket.org/erp-praktikum/abap.git
             - sh .pipelines/synchronize-repository.sh
             - echo "Repository has been successfully synchronized."
