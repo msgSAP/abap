@@ -1,7 +1,7 @@
 #git push https://${USER}:${PW}@bitbucket.org/erp-praktikum/abap.git
 
 git config --global --unset https.proxy
-git push https://dachenej:${PW}@bitbucket.org/erp-praktikum/abap.git
+git push --force https://dachenej:${PW}@bitbucket.org/erp-praktikum/abap.git
 
 
 #git config julius.dacheneder@msg.group 8tr5874vuu7bne13aphw4ag829iowh@bots.bitbucket.org
