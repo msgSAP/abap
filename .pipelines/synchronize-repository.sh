@@ -2,10 +2,6 @@
 
 git config --global --unset https.proxy
 
-
-git remote add old https://dachenej:${PW}@bitbucket.org/erp-praktikum/abap.git
-git fetch --unshallow old
-
 git push --force https://dachenej:${PW}@bitbucket.org/erp-praktikum/abap.git
 
 
