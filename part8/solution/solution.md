@@ -25,7 +25,7 @@ Die Datenmenge ist geringer, da nicht alle Datensätze von der Datenbank zum App
     
         CONSTANTS lc_customer_id TYPE /dmo/customer_id VALUE '000007'.
     
-        DATA ls_travel TYPE zraph_travel_info.
+        DATA ls_travel TYPE zraph_##_travel_info.
         DATA lv_concat TYPE string.
     
     
