@@ -20,8 +20,8 @@
     
         CONSTANTS lc_customer_id TYPE /dmo/customer_id VALUE '000007'.
     
-        DATA lt_travel TYPE zraph_travel_info_tab.
-        DATA ls_travel TYPE zraph_travel_info.
+        DATA lt_travel TYPE zraph_##_travel_info_tab.
+        DATA ls_travel TYPE zraph_##_travel_info.
         DATA lv_concat TYPE string.
     
     
