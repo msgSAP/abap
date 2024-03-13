@@ -36,12 +36,12 @@ Lösung inklusive 6. (Optional); nicht gezeigt: Nachrichtenklasse
         TRY.
             ls_flight = lt_flight[ lc_index ].
     
-            MESSAGE ID 'ZABAP010' TYPE 'I' NUMBER '001' WITH lc_index INTO DATA(lv_msg).
+            MESSAGE ID 'ZABAP010_##' TYPE 'I' NUMBER '001' WITH lc_index INTO DATA(lv_msg).
             out->write( EXPORTING data   = lv_msg ).
             out->write( EXPORTING data   = ls_flight ).
             out->write( EXPORTING data   = '----------------------------------------------------------------------------' ).
           CATCH cx_sy_itab_line_not_found.
-            MESSAGE ID 'ZABAP010' TYPE 'I' NUMBER '002' WITH lc_index INTO lv_msg.
+            MESSAGE ID 'ZABAP010_##' TYPE 'I' NUMBER '002' WITH lc_index INTO lv_msg.
             out->write( EXPORTING data   = lv_msg ).
         ENDTRY.
     
