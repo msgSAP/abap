@@ -37,9 +37,9 @@
           FROM zraph_##_travel INTO TABLE @DATA(travels).
         SELECT hotel_id FROM zraph_hotel INTO TABLE @DATA(hotels).
         LOOP AT travels ASSIGNING FIELD-SYMBOL(<travel>).
-          DATA(index) = sy-tabix.
-          READ TABLE hotels INDEX index MOD hotel_count + 1 INTO DATA(hotel).
           TRY.
+            DATA(index) = sy-tabix.
+            READ TABLE hotels INDEX index MOD hotel_count + 1 INTO DATA(hotel).
             IF index MOD 4 <= 2.
               APPEND VALUE #( parent_uuid   = <travel>-travel_uuid
                               roomrsv_uuid  = cl_system_uuid=>create_uuid_x16_static( )
