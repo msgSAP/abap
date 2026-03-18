@@ -84,7 +84,7 @@ Anwendung:	`ZABAP010_##_DATA_GENERATOR`
                               currency_code = <travel>-currency_code ) TO roomreservations.
             ENDIF.
             CATCH cx_uuid_error.
-          ENDTY.
+          ENDTRY.
         ENDLOOP.
         INSERT zraph_##_roomrsv FROM TABLE @roomreservations.
         out->write( 'Room reservation data generated.' ).
